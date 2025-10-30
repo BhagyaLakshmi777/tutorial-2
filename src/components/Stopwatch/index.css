@@ -1,0 +1,72 @@
+/* Write CSS here */
+.stopwatch-container {
+  background-image: url('https://assets.ccbp.in/frontend/react-js/stopwatch-lg-bg.png');
+  min-height: 100vh;
+  background-position: center;
+  background-size: cover;
+  padding-left: 40px;
+  padding-top: 40px;
+}
+.heading {
+  color: #333333;
+  font-size: 30px;
+  font-weight: bold;
+  font-family: 'Roboto';
+}
+.timer-container {
+  box-shadow: 0px 4px 16px 0px #bfbfbf;
+  height: 300px;
+  width: 300px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+.image-1 {
+  height: 15px;
+  width: 15px;
+  margin-right: 6px;
+}
+.time-title {
+  color: #333333;
+  font-size: 16px;
+  font-weight: bold;
+  font-family: 'Roboto';
+}
+.countdown {
+  color: #333333;
+  font-size: 25px;
+  font-weight: bold;
+  font-family: 'Roboto';
+}
+.btn {
+  color: #ffffff;
+  font-size: 15px;
+  font-family: 'Roboto';
+  border: none;
+  outline: none;
+  border-radius: 4px;
+  height: 30px;
+  width: 80px;
+  margin: 5px;
+}
+.start-btn {
+  background-color: #1db05f;
+}
+.stop-btn {
+  background-color: #ef0d36;
+}
+.reset-btn {
+  background-color: #eaa800;
+}
+@media screen and (max-width: 767px) {
+  .stopwatch-container {
+    background-image: url('https://assets.ccbp.in/frontend/react-js/stopwatch-sm-bg.png');
+  }
+  .heading {
+    font-size: 20px;
+  }
+}
+@media screen and (max-width: 575px){
+  
+}
